@@ -1,0 +1,9 @@
+# Sao chép thành application-local.yml (gitignored) và điền thông tin cục bộ
+spring:
+  datasource:
+    username: postgres
+    password: YOUR_POSTGRES_PASSWORD
+
+app:
+  jwt:
+    secret: CHANGE_ME_AT_LEAST_32_CHARS_LONG_SECRET_KEY
